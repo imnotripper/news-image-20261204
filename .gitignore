@@ -1,3 +1,4 @@
+# kit + build artifacts: never part of the entry snapshot
 kit/
 kit.tar.gz
 transcripts.tar.gz
